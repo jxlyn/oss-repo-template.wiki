@@ -1,0 +1,3 @@
+2. This week, I learned more about NERF. I created my own branch based on the NERF web-app. I found a bug in the web-app repository, when users click on upload video, the page will not be refresh. Also, the features on the homepage are incorrect. I fixed the problem and updated the team member page. Next week, hopefully I will come up with new ideas about how to improve the UI. 
+
+https://github.com/NeRF-or-Nothing/web-app/commit/a2a83bf6a113c66c301dcf564e7a47f44afe50c5
