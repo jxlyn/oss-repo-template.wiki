@@ -1,0 +1,3 @@
+This week, I further modified the format of the webpage, I removed the underlines on the navigation bar, rearranged the component on the main page, and added more descriptions about Nerf Or Nothing on its home page. I researched the videos and attached them to the home page. Furthermore, I read various papers about Neural Radiance Fields, I learned how this model work. I started writing the abstract and models. Hopefully, I will finish everything that I want to include in the homepage before the end of the semester.
+
+https://github.com/NeRF-or-Nothing/web-app/commit/6f121e40e5d5bdc4c96e66866c79d32311729e8f
